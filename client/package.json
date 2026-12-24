@@ -17,7 +17,7 @@
     "@biomejs/biome": "^2.6.11",
     "@hono/vite-dev-server": "^0.26.1",
     "@hono/vite-ssg": "^0.3.3",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vite": "^8.4.5",
     "vitest": "^3.2.4"
   }
