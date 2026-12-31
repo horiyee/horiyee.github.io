@@ -21,8 +21,8 @@ importers:
         specifier: ^2.6.12
         version: 2.6.12
       '@hono/vite-dev-server':
-        specifier: ^0.26.1
-        version: 0.26.1(hono@4.13.23)
+        specifier: ^0.27.0
+        version: 0.27.0(hono@4.13.23)
       '@hono/vite-ssg':
         specifier: ^0.3.3
         version: 0.3.3(hono@4.13.23)
@@ -46,8 +46,8 @@ importers:
         specifier: ^2.6.12
         version: 2.6.12
       '@hono/vite-dev-server':
-        specifier: ^0.26.1
-        version: 0.26.1(hono@4.13.23)
+        specifier: ^0.27.0
+        version: 0.27.0(hono@4.13.23)
       '@hono/vite-ssg':
         specifier: ^0.3.3
         version: 0.3.3(hono@4.13.23)
@@ -288,17 +288,17 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@hono/node-server@1.19.17':
-    resolution: {integrity: sha512-dSneS5qhiauZWGDCeK4o695Xd9nUNjviSZCMQrj10eetr8Uln1ucn6bbphOM6UynAMMtNIzZNSpL9vnASJwrPQ==}
-    engines: {node: '>=18.14.1'}
+  '@hono/node-server@2.2.0':
+    resolution: {integrity: sha512-eRiJ2DMgLE5RPSUmU/MApJpXf5TqK3RnGdqXldPExzX/90FdXN4o92r4TDSXowMSEJ6HSNJB6XfBiuiGsqdP4g==}
+    engines: {node: '>=22.12.0'}
     peerDependencies:
-      hono: ^4
+      hono: ^4 || ^5.0.0-0
 
-  '@hono/vite-dev-server@0.26.1':
-    resolution: {integrity: sha512-OlcWoXjNogKiJhVwV/ftMK87UcsJmIBfmImSdI4e8to/ZdwNHrW9ddKw2OGHjXI5/uS2RaZr+2y+l8T9VFbCmw==}
-    engines: {node: '>=18.14.1'}
+  '@hono/vite-dev-server@0.27.0':
+    resolution: {integrity: sha512-IimvTvRqAuHox70NXFEOPvQb3pLESkryJnCmS0I5s9gQt4eFtGxoQSv3xS1z/pJRnERXye26s3tewLO3U7vbUw==}
+    engines: {node: '>=22.12.0'}
     peerDependencies:
-      hono: '*'
+      hono: '>=4.7.0'
       miniflare: '*'
       wrangler: '*'
     peerDependenciesMeta:
@@ -739,8 +739,8 @@ packages:
   balanced-match@1.0.2:
     resolution: {integrity: sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw==}
 
-  brace-expansion@2.1.4:
-    resolution: {integrity: sha512-hGfVzPxthbf3+2yjg/RBs60cB0FhqBS/zvdV/4wn4/BmN0bNMMHPc4V/BbFieqf1TKAGGAHnY4eSjajCl0f2Xg==}
+  brace-expansion@2.1.8:
+    resolution: {integrity: sha512-BnlDzDYQoplTsZSvPi86CNzmbcb07X8ufR8fk1zivaiEJlXJkiq1MQyDCVmlWcsWbj6aWXqHnrwwevbrm/Saig==}
 
   cac@6.7.14:
     resolution: {integrity: sha512-b6Ilus+c3RrdDk+JhLKUAQfzzgLEPy6wcXqS7f/xe1EETvsDP6GORG7SFuOs6cID5YkqchW/LXZbX5bc8j7ZcQ==}
@@ -1225,13 +1225,13 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/node-server@1.19.17(hono@4.13.23)':
+  '@hono/node-server@2.2.0(hono@4.13.23)':
     dependencies:
       hono: 4.13.23
 
-  '@hono/vite-dev-server@0.26.1(hono@4.13.23)':
+  '@hono/vite-dev-server@0.27.0(hono@4.13.23)':
     dependencies:
-      '@hono/node-server': 1.19.17(hono@4.13.23)
+      '@hono/node-server': 2.2.0(hono@4.13.23)
       hono: 4.13.23
       minimatch: 9.0.9
 
@@ -1491,7 +1491,7 @@ snapshots:
 
   balanced-match@1.0.2: {}
 
-  brace-expansion@2.1.4:
+  brace-expansion@2.1.8:
     dependencies:
       balanced-match: 1.0.2
 
@@ -1622,7 +1622,7 @@ snapshots:
 
   minimatch@9.0.9:
     dependencies:
-      brace-expansion: 2.1.4
+      brace-expansion: 2.1.8
 
   ms@2.1.3: {}
 
